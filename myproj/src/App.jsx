@@ -10,7 +10,7 @@ import { useEffect, useRef, useState } from "react";
 // ---------- DATA ----------
 const profile = {
   name: "Dhruv Naina",
-  photo: "/photo.png",
+  photo: "../photo.png",
   roles: [
     "GenAI Developer",
     "AI Application Developer",
